@@ -18,7 +18,19 @@
 
 <div align="center">
 
-[![Release](https://img.shields.io/github/v/release/luolangaga/tubatools?style=flat-square&labelColor=5b624a&color=a7bc77&logo=windows11&logoColor=white)](https://github.com/luolangaga/tubatools/releases/latest) [![Downloads](https://img.shields.io/github/downloads/luolangaga/tubatools/total?style=flat-square&labelColor=5b624a&color=a7bc77)](https://github.com/luolangaga/tubatools/releases) [![Platform](https://img.shields.io/badge/Windows-10%201809%2B-a8d6d9?style=flat-square&labelColor=5b624a&logo=windows&logoColor=white)](guide/en/getting-started.md#system-requirements) [![.NET](https://img.shields.io/badge/.NET-10-b8c69a?style=flat-square&labelColor=5b624a&logo=dotnet&logoColor=white)](guide/en/getting-started.md#build-from-source) [![Bundled Tools](https://img.shields.io/badge/Bundled%20Tools-89%20apps-b8c69a?style=flat-square&labelColor=5b624a)](guide/en/bundled-tools.md) [![License](https://img.shields.io/badge/License-GPL--3.0-a8d6d9?style=flat-square&labelColor=5b624a)](LICENSE)
+<p align="center">
+  <a href="https://github.com/luolangaga/tubatools/releases/latest"><img src="images/readme/badges/release-en.svg" height="20" alt="Latest release"></a>
+  <a href="https://github.com/luolangaga/tubatools/releases"><img src="images/readme/badges/downloads-en.svg" height="20" alt="Total downloads"></a>
+  <a href="guide/en/getting-started.md#system-requirements"><img src="images/readme/badges/platform-en.svg" height="20" alt="Runs on Windows 10 1809 and later"></a>
+  <a href="guide/en/getting-started.md#build-from-source"><img src="images/readme/badges/dotnet-en.svg" height="20" alt="Built on .NET 10"></a>
+  <a href="guide/en/bundled-tools.md"><img src="images/readme/badges/toolkit-en.svg" height="20" alt="89 bundled tools"></a>
+  <a href="LICENSE"><img src="images/readme/badges/license-en.svg" height="20" alt="License GPL-3.0"></a>
+</p>
+
+<p align="center">
+  <a href="https://trendshift.io/repositories/51042?utm_source=repository-badge&utm_medium=badge&utm_campaign=badge-repository-51042" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/51042" alt="luolangaga%2Ftubatools | Trendshift" width="250" height="55"/></a>
+  <a href="https://trendshift.io/repositories/51042?utm_source=trendshift-badge&utm_medium=badge&utm_campaign=badge-trendshift-51042" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/51042/daily?language=C%23" alt="luolangaga%2Ftubatools | Trendshift" width="250" height="55"/></a>
+</p>
 
 Tools for a new PC, from first-boot checks and benchmarks to drivers, cleanup and everyday maintenance.
 
@@ -107,8 +119,6 @@ Thanks to everyone who has contributed code, filed issues or improved the docs â
 
 <a href="https://hellogithub.com/repository/luolangaga/tubatools" target="_blank"><img src="https://api.hellogithub.com/v1/widgets/recommend.svg?rid=f86864b693ec4f5ca75749cc152de2e8&claim_uid=9j2VeIwBLtJZzfr" alt="Featuredï½œHelloGitHub" style="width: 250px; height: 54px;" width="250" height="54" /></a>
 <a href="https://atomgit.com/luolangaga/tubatool"><img alt="AtomGit G-Star" src="https://atomgit.com/luolangaga/tubatool/star/new_badge.svg" height="55"/></a>
-<a href="https://trendshift.io/repositories/51042?utm_source=repository-badge&utm_medium=badge&utm_campaign=badge-repository-51042" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/51042" alt="luolangaga%2Ftubatools | Trendshift" width="250" height="55"/></a>
-<a href="https://trendshift.io/repositories/51042?utm_source=trendshift-badge&utm_medium=badge&utm_campaign=badge-trendshift-51042" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/51042/daily?language=C%23" alt="luolangaga%2Ftubatools | Trendshift" width="250" height="55"/></a>
 <a href="https://trendshift.io/repositories/51042?utm_source=trendshift-badge&utm_medium=badge&utm_campaign=badge-trendshift-51042" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/51042/monthly?language=C%23" alt="luolangaga%2Ftubatools | Trendshift" width="250" height="55"/></a>
 
 </details>
